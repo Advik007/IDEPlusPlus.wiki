@@ -1,4 +1,4 @@
-## I. Compilation
+## a. Compilation
 We are using **CMD** to compile programs. 
 
 ***NOTE:** IDE++ does not run if compiler errors are present in the program.* 
