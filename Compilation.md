@@ -6,3 +6,4 @@ We are using **CMD** to compile programs.
 <br>
 Even so, we use GCC (C Code Compiler & Debugger) to successfully compile the project! In the IIIrd section, we will be using *CMD* to compile the C code.
 
+Now that, we have completed our first Content, let us move on.
