@@ -12,10 +12,11 @@ We would be talking about several key factors in detail to explain the working o
 We are using **CMD** to compile programs. 
 
 ***NOTE:** IDE++ does not run if compiler errors are present in the program.* 
-<br>
-Even such so, we use GCC (C Code Compiler & Debugger) to successfully compile the project! In the IIIrd section, we will be using *CMD* to compile the C code.
 
-## II. Prerequites
+<br>
+Even so, we use GCC (C Code Compiler & Debugger) to successfully compile the project! In the IIIrd section, we will be using *CMD* to compile the C code.
+
+## II. Prerequisites
 - For this to work, we need to conduct several steps:
   1. Downloading
   2. Installation
@@ -24,4 +25,4 @@ Even such so, we use GCC (C Code Compiler & Debugger) to successfully compile th
 #### i. Downloading
 - Download the [MinGW Application](http://www.mediafire.com/file/r1tfos6g5jbmfvk/mingw-get-setup.exe/file).
 <br>
-![Click on the Download Button on the above link](Screenshot%20(1).png)
+![](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(1).png)
