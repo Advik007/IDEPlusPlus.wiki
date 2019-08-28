@@ -25,4 +25,4 @@ Even so, we use GCC (C Code Compiler & Debugger) to successfully compile the pro
 #### i. Downloading
 - Download the [MinGW Application](http://www.mediafire.com/file/r1tfos6g5jbmfvk/mingw-get-setup.exe/file).
 <br>
-![Screenshot (1)](https://ibb.co/DzZfs1m)
+<img src="https://ibb.co/DzZfs1m">
