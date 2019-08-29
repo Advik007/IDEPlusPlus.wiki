@@ -7,6 +7,7 @@ For this project to **work** you require, certain programs to be installed on yo
 - We would also need to delicately install the above.
 
 ## MinGW
+#### Downloading
 To download MinGW, follow the below steps:
 - [Click on the hyperlink to be redirected to MediaFire to download MinGW](http://www.mediafire.com/file/r1tfos6g5jbmfvk/mingw-get-setup.exe/file).
  ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(1).png "MediaFire Download Page")
@@ -97,5 +98,11 @@ To download MinGW, follow the below steps:
 - Once complete, close the dialogue.
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(13).png "MinGW")
+
+#### Installation & Addition to System Variables
+- In Windows 8 and above, follow the below steps.
+- In the Search Bar, search "Control Panel" and open it up.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(14).png "MinGW")
+
 
 
