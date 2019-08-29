@@ -83,6 +83,15 @@ To download MinGW, follow the below steps:
   60. msys-xz-bin
   61. msys-zlib-dll
 
-- Well, that's it. Whew! Ensure that **all** these 61 packages are there when you install this! (P.S: I literally wrote the whole thing, so yeah. It's **that** important)
+- Well, that's it. Whew! Ensure that **all** these 61 packages are there when you install this! (P.S: I literally wrote the whole thing, so yes, it's **that** important.)
+
+- Now that you've done that, let's do the next step. Under the drop-down of "Installation", click "Apply Changes".
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(10).png "MinGW")
+- A new tab would open up and click "Apply".
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(11).png "MinGW")
+- A new tab would look like this. Please wait for at least 20 minutes for all content to finish downloading.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(12).png "MinGW")
+- Once complete, close the dialogue.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(13).png "MinGW")
 
 
