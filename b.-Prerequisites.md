@@ -19,7 +19,7 @@ To download MinGW, follow the below steps:
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(8).png "MinGW")
 <br>
 - To install a part of the MinGW compiler, view the below figure and click on "Mark for Installation".
-![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(8).png "MinGW")
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(9).png "MinGW")
 - Now, click the following packages to install. These are given below.
   1. mingw32-binutils-bin
   2. mingw32-gcc-bin
