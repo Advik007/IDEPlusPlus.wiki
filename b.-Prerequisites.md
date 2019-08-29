@@ -14,5 +14,8 @@ To download MinGW, follow the below steps:
  ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(2).png "Download")
 - Once completed, open the installer (or) run the application.
 - Ensure the path of the installation be "C:\MinGW".
- ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(7).png "MediaFire Download Page")
+ ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(7).png "MinGW")
+- Once downloaded, the MinGW installation software ought to open up. If not, search for it on your computer!
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(8).png "MinGW")
+
 
