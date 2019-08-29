@@ -8,4 +8,4 @@ For this project to **work** you require, certain programs to be installed on yo
 ## MinGW
 To download MinGW, follow the below steps:
 <br>
-- Click on the hyperlink to be redirected to the Download Page! [MinGW](http://www.mediafire.com/file/r1tfos6g5jbmfvk/mingw-get-setup.exe/file).
+- [Click on the hyperlink to be redirected to MediaFire to download MinGW](http://www.mediafire.com/file/r1tfos6g5jbmfvk/mingw-get-setup.exe/file).
