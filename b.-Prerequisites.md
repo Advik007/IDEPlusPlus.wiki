@@ -43,5 +43,46 @@ To download MinGW, follow the below steps:
   20. mingw32-libmpfr-dll
   21. mingw32-libquadmath-dll
   22. mingw32-libssp-dll
+  23. mingw32-libstdc++-dll
+  24. mingw32-libz-dll
+  25. mingw32-mingw-get-bin
+  26. mingw32-mingw-get-gui
+  27. mingw32-mingw-get-lic
+  28. mingw32-mingwrt-dev
+  29. mingw32-mingwrt-dll
+  30. mingw32-w32api-dev
+  31. mingw32-wsl-features-cfg
+  32. msys-base-bin
+  33. msys-bash-bin
+  34. msys-bzip2-bin
+  35. msys-core-bin
+  36. msys-core-doc
+  37. msys-core-ext
+  38. msys-core-lic
+  39. msys-coreutils-bin
+  40. msys-diffutils-bin
+  41. msys-dos2unix-bin
+  42. msys-file-bin
+  43. msys-findutils-bin
+  44. msys-gawk-bin
+  45. msys-grep-bin
+  46. msys-gzip-bin
+  47. msys-less-bin
+  48. msys-libbz2-dll
+  49. msys-libiconv-dll
+  50. msys-libintl-dll
+  51. msys-liblzma-dll
+  52. msys-libmagic-dll
+  53. msys-libregex-dll
+  54. msys-libtermcap-dll
+  55. msys-make-bin
+  56. msys-sed-bin
+  57. msys-tar-bin
+  58. msys-termcap-bin
+  59. msys-texinfo-bin
+  60. msys-xz-bin
+  61. msys-zlib-dll
+
+- Well, that's it. Whew! Ensure that **all** these 61 packages are there when you install this! (P.S: I literally wrote the whole thing, so yeah. It's **that** important)
 
 
