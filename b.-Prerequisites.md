@@ -111,6 +111,6 @@ To download MinGW, follow the below steps:
 - Click on "System" and "Advanced System Settings".
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(16).png "MinGW")
-
-
-
+- BE **VERY CAREFUL HERE**. **Anything wrong here can potentially mess up your computer.**
+- Click on "Environment Variables".
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(17).png "MinGW")
