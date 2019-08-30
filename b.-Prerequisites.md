@@ -105,9 +105,11 @@ To download MinGW, follow the below steps:
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(14).png "MinGW")
 
 - Click on "System and Security".
+
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(15).png "MinGW")
 
 - Click on "System" and "Advanced System Settings".
+
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(16).png "MinGW")
 
 
