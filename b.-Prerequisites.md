@@ -103,6 +103,10 @@ To download MinGW, follow the below steps:
 - In Windows 8 and above, follow the below steps.
 - In the Search Bar, search "Control Panel" and open it up.
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(14).png "MinGW")
+- Click on "System and Security".
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(15).png "MinGW")
+- Click on "System" and "Advanced System Settings".
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(16).png "MinGW")
 
 
 
