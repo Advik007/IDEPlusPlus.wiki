@@ -122,7 +122,8 @@ To download MinGW, follow the below steps:
   2. After the most recent path, type a semicolon ';' and then type:
   3. "C:\MinGW\bin"
 
-![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(19).png "MinGW")
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(20).png "MinGW")
+- **DO NOT DELETE ANYTHING FROM THE PATH.** *Any mistakes made by you, as a user, will not be contemplated by me, the creator, whatsoever. Please understand that any flaws in instruction-following is the fault of the user, and not of the maker.*
 
 
 
