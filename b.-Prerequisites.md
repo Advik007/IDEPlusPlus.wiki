@@ -102,12 +102,11 @@ To download MinGW, follow the below steps:
 #### Installation & Addition to System Variables
 - In Windows 8 and above, follow the below steps.
 - In the Search Bar, search "Control Panel" and open it up.
-![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(14).png "MinGW")
 
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(14).png "MinGW")
 - Click on "System and Security".
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(15).png "MinGW")
-
 - Click on "System" and "Advanced System Settings".
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(16).png "MinGW")
@@ -115,3 +114,15 @@ To download MinGW, follow the below steps:
 - Click on "Environment Variables".
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(17).png "MinGW")
+- Scroll through 'System Variables' until you find "PATH".
+
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(18).png "MinGW")
+- Click on Edit.
+  1. You would probably see other paths, so, here's what you need to do.
+  2. After the most recent path, type a semicolon ';' and then type:
+  3. "C:\MinGW\bin"
+
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(19).png "MinGW")
+
+
+
