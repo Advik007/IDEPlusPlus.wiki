@@ -130,7 +130,11 @@ To download MinGW, follow the below steps:
 - I would write the command and would show you the output. If you have received the same output, congratulations, you can move on!
 
 1. Type 'path'. If you see C:\MinGW\bin within your path, move on.
+
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(21).png "")
+2. Type 'gcc -v'. If you see 'gcc version 8.2.0' at the end, move on.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(22).png "MinGW")
+ 
 
 
 
