@@ -3,7 +3,6 @@ For this project to **work** you require, certain programs to be installed on yo
 <br>
 - Given below are few things you require to download:
   1. MinGW - GCC and G++ Compiler
-  
 - We would also need to delicately install the above.
 
 ## MinGW
@@ -123,7 +122,15 @@ To download MinGW, follow the below steps:
   3. "C:\MinGW\bin"
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(20).png "MinGW")
-- **DO NOT DELETE ANYTHING FROM THE PATH.** *Any mistakes made by you, as a user, will not be contemplated by me, the creator, whatsoever. Please understand that any flaws in instruction-following is the fault of the user, and not of the maker.*
+- **DO NOT DELETE ANYTHING FROM THE PATH.** *Any mistakes made by you, as a user, will not be contemplated by me, the creator, whatsoever. Please understand that any flaws in instruction-following is the fault of the user, and not of the maker. Refer to Clause 1 of the Main Page.*
+
+#### Testing for Correct Installation
+- Open up "CMD" (Command Prompt).
+- To check whether you have followed the above steps appropriately, we will run a few commands on CMD to test this.
+- I would write the command and would show you the output. If you have received the same output, congratulations, you can move on!
+
+1. Type 'path'. If you see C:\MinGW\bin within your path, move on.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(21).png "")
 
 
 
