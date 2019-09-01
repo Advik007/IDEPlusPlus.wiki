@@ -20,4 +20,4 @@ Alright, let's begin on the coding and factual data of CMD.
 
 #### SYNTAX FOR 'CD'
 - Here's the syntax for using CD in CMD.
-![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(23).png "CD Syntax") 
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(24).png "CD Syntax") 
