@@ -135,6 +135,11 @@ To download MinGW, follow the below steps:
 - Type 'gcc -v'. If you see 'gcc version 8.2.0' at the end, move on.
 
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(22).png "MinGW")
+
+### Conclusion
+You have thus, successfully completed the prerequisites, if you have seen all the above things.
+ 
+- You may now move on to the next section.
  
 
 
