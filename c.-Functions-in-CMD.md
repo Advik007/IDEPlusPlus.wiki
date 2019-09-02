@@ -12,7 +12,6 @@ Alright, let's begin on the coding and factual data of CMD.
 - In brief, I would explain to you, few CMD functions, such as:
   1. CD
   2. DIR
-  3. DIR \A
 
 ### CD
 - CD in CMD stands for 'Change Directory'.
@@ -21,3 +20,5 @@ Alright, let's begin on the coding and factual data of CMD.
 #### SYNTAX FOR 'CD'
 - Here's the syntax for using CD in CMD.
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(24).png "CD Syntax") 
+
+### DIR
