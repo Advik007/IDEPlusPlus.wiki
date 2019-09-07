@@ -22,3 +22,12 @@ Alright, let's begin on the coding and factual data of CMD.
 ![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(24).png "CD Syntax") 
 
 ### DIR
+- DIR in CMD stands for 'List Items in Directory'.
+- This would just be used for easy navigation.
+
+#### SYNTAX FOR DIR
+- Here's the syntax for using DIR in CMD.
+![alt text](https://github.com/Advik007/IDEPlusPlus/blob/master/Screenshot%20(25).png "CD Syntax") 
+
+Well, that's it. IF you have finished this, move to the next section. 
+This section was **EXTREMELY IMPORTANT.** Make sure you read through this and practice it.
